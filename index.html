@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Página Responsiva com Variáveis CSS</title>
+  <style>
+    /* =========================
+       VARIÁVEIS GLOBAIS (:root)
+       ========================= */
+    :root {
+      /* Fonte */
+      --font-size-title: 20px;
+      --font-size-subtitle: 16px;
+      --font-size-text: 14px;
+
+      /* Espaçamentos */
+      --spacing-section: 15px;
+      --spacing-between: 10px;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f4f4f9;
+      color: #2c3e50;
+    }
+
+    header {
+      background: #3498db;
+      color: #fff;
+      text-align: center;
+      padding: var(--spacing-section);
+    }
+
+    header h1 {
+      font-size: var(--font-size-title);
+      margin-bottom: var(--spacing-between);
+    }
+
+    header p {
+      font-size: var(--font-size-subtitle);
+    }
+
+    section {
+      padding: var(--spacing-section);
+      text-align: center;
+    }
+
+    section h2 {
+      font-size: var(--font-size-subtitle);
+      margin-bottom: var(--spacing-between);
+    }
+
+    section p {
+      font-size: var(--font-size-text);
+      margin-bottom: var(--spacing-between);
+    }
+
+    footer {
+      background: #2c3e50;
+      color: #fff;
+      text-align: center;
+      padding: var(--spacing-section);
+    }
+
+    /* =========================
+       MEDIA QUERIES
+       ========================= */
+
+    /* TELAS MÉDIAS (tablets) */
+    @media (min-width: 600px) {
+      :root {
+        --font-size-title: 26px;
+        --font-size-subtitle: 20px;
+        --font-size-text: 16px;
+        --spacing-section: 25px;
+        --spacing-between: 15px;
+      }
+    }
+
+    /* TELAS GRANDES (desktops) */
+    @media (min-width: 1024px) {
+      :root {
+        --font-size-title: 32px;
+        --font-size-subtitle: 24px;
+        --font-size-text: 18px;
+        --spacing-section: 40px;
+        --spacing-between: 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Minha Página Responsiva</h1>
+    <p>Usando variáveis CSS e Media Queries</p>
+  </header>
+
+  <section>
+    <h2>Sobre</h2>
+    <p>
+      Este é um exemplo de como utilizar variáveis CSS para tamanhos de fonte e espaçamentos,
+      tornando o design flexível em diferentes dispositivos.
+    </p>
+  </section>
+
+  <footer>
+    <p>© 2025 - Valdione.silva</p>
+  </footer>
+
+</body>
+</html>
